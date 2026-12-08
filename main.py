@@ -24,6 +24,4 @@ def quote() -> dict[str, int]:
         return {"total": QUOTE_TOTAL}
     if release == "v0.2.0":
         return {"amount": QUOTE_TOTAL}
-    # The branches above preserve the two images used to demonstrate the incident.
-    # New releases use this response.
-    return {"total": QUOTE_TOTAL}
+    return {"total": QUOTE_TOTAL, "amount": QUOTE_TOTAL}
